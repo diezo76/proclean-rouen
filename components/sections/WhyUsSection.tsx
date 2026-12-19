@@ -52,14 +52,14 @@ export default function WhyUsSection({ items }: WhyUsSectionProps) {
             </AnimateOnScroll>
           </div>
 
-          {/* Right: badge 530+ */}
+          {/* Right: badge note Google réelle */}
           <AnimateOnScroll delay={0.1}>
             <div className="bg-white/[0.08] backdrop-blur-sm border border-white/10 rounded-xl px-6 py-4 text-center md:text-right shrink-0">
               <div className="text-3xl font-extrabold text-white leading-none">
-                530+
+                4,8/5
               </div>
               <div className="text-xs text-slate-400 uppercase tracking-wider mt-1">
-                interventions réalisées
+                sur 32 avis Google
               </div>
             </div>
           </AnimateOnScroll>
