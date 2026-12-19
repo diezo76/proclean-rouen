@@ -52,8 +52,8 @@ export const rouenContent: RouenContent = {
           description:
             'Toute intervention fait l\'objet d\'un contrôle qualité minutieux assorti de garanties fermes. Votre sérénité constitue notre objectif principal.',
           icon: 'Star',
-          stat: '98%',
-          statLabel: 'clients satisfaits',
+          stat: '4,8/5',
+          statLabel: 'sur 32 avis Google',
         },
         {
           title: 'Tarifs transparents',
@@ -118,30 +118,30 @@ export const rouenContent: RouenContent = {
       ],
       counters: [
         { value: 20, suffix: '', label: 'Services proposés' },
-        { value: 98, suffix: '%', label: 'Clients satisfaits' },
-        { value: 530, suffix: '+', label: 'Interventions réalisées' },
+        { value: 32, suffix: '', label: 'Avis Google' },
+        { value: 11, suffix: '', label: 'Communes voisines desservies' },
       ],
     },
     testimonials: [
       {
         name: 'Steven A.',
         rating: 5,
-        text: 'J\'ai fait appel à ProClean pour le nettoyage de mon appartement pour la remise des clés et je suis entièrement satisfait. Équipe très réactive, échanges simples et fluides, grande disponibilité et surtout un travail impeccable. L\'appartement était parfaitement propre. Je recommande ProClean sans hésitation !',
+        text: 'J’ai fait appel à Pro Clean pour le nettoyage de mon appartement pour la remise des clés et je suis entièrement satisfait. Équipe très réactive, échanges simples et fluides, grande disponibilité et surtout un travail impeccable. L’appartement était parfaitement propre, exactement ce qu’il fallait pour l’état des lieux. Je recommande Pro Clean sans hésitation !',
       },
       {
         name: 'Théo F.',
         rating: 5,
-        text: 'Travail minutieux sur mon canapé qui était très taché, facture par mail, personne sérieuse et ponctuelle. Je ne peux que recommander ProClean ! Je n\'hésiterais pas à le recontacter dans le futur.',
+        text: 'Travail minutieux sûr mon canapé qui était très taché, facture par mail, personne sérieuse et ponctuelle. Je ne peux que recommander ProClean et surtout MOHAMED TOURE ! Je n\'hésiterais pas à le recontacter dans le futur !',
       },
       {
         name: 'Emma G.',
         rating: 5,
-        text: 'Mon canapé est redevenu comme neuf ! On m\'a même contacté 2-3 jours après pour savoir si le séchage c\'était bien passé et que les taches étaient bien parties. Entreprise très sérieuse, la personne qui est venue était très sympa. Je recommande.',
+        text: 'J’ai fais appelle à proclean pour mon canapé. Mon canapé est redevenu comme neuf ! On m’a même contacté 2-3 jours après pour savoir si le séchage c’était bien passer et que les taches etaient bien partis. Entreprise très sérieuse, la personne qui est venu était très sympa Je recommande',
       },
       {
         name: 'Zen G.',
         rating: 5,
-        text: 'J\'ai fait appel à ProClean pour le nettoyage de l\'appartement suite à un déménagement, et j\'ai été ravie. Le contact téléphonique est rapide, agréable, fluide. Les prix sont raisonnables. La prestation impeccable. Bref, que du positif !',
+        text: 'J\'ai fais appel à Proclean pour effectuer le nettoyage de l\'appartement de mon papa suite à son déménagement, et j\'ai été ravie de cette collaboration. Le contact téléphonique est rapide, agréable, fluide. Les prix sont raisonnables. La prestation impeccable. Petit plus : mon papa est handicapé et l\'équipe a su comprendre et s\'adapter à ses besoins. Bref, que du positif !',
       },
     ],
     ctaMid: {

@@ -42,7 +42,7 @@ export default function TestimonialsCarousel({
             {heading}
           </Heading>
           <p className="text-center text-proclean-blue font-medium mb-12">
-            5/5 sur Google — 98% de satisfaction client
+            4,8/5 sur Google (32 avis, relevé du 19/12/2026)
           </p>
         </AnimateOnScroll>
 
