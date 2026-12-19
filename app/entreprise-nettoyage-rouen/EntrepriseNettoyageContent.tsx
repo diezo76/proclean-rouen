@@ -22,7 +22,7 @@ const SERVICES = [
 const WHY_US = [
   { stat: '24h', label: 'Devis gratuit', desc: 'Vous nous appelez, on vous envoie un devis détaillé sous 24h. Pas de surprise, pas de frais cachés.' },
   { stat: '530+', label: 'Interventions', desc: 'Plus de 530 chantiers réalisés à Rouen et dans la métropole. On connaît le terrain.' },
-  { stat: '5/5', label: 'Google', desc: 'Note maximale sur Google. Nos clients ne laissent pas d\'avis par hasard.' },
+  { stat: '4,8/5', label: 'Google', desc: 'Note moyenne sur 32 avis Google (relevé du 19/12/2026).' },
   { stat: '0€', label: 'Frais cachés', desc: 'Le prix du devis, c\'est le prix que vous payez. Point.' },
 ];
 
@@ -55,7 +55,7 @@ export default function EntrepriseNettoyageContent() {
                 ))}
               </div>
               <span className="text-[13px] text-white/70 font-medium">
-                5/5 sur Google — 530+ interventions
+                4,8/5 sur Google (32 avis) — 530+ interventions
               </span>
             </div>
           </AnimateOnScroll>

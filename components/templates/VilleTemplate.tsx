@@ -21,7 +21,7 @@ export default function VilleTemplate({ city }: { city: CityData }) {
                 ))}
               </div>
               <span className="text-[13px] text-white/70 font-medium">
-                5/5 sur Google — 530+ interventions
+                4,8/5 sur Google (32 avis) — 530+ interventions
               </span>
             </div>
           </AnimateOnScroll>
