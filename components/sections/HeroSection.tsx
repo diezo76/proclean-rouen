@@ -79,7 +79,7 @@ export default function HeroSection({
   };
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-28 pb-12 md:pt-32 md:pb-16">
       {/* Background image */}
       <Image
         src="/images/hero/nettoyage-appartement-rouen-hero.webp"
